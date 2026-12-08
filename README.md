@@ -14,7 +14,6 @@ S.No	Name of the Apparatus	Range	Quantity
 8.	Diode	1N4007	2
 9.	Connecting wires and probes	As required	
 
-
 **THEORY:**
 
 **MONOSTABLE MULTIVIBRATOR**
